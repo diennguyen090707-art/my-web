@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NexusMarket - Game Asset Exchange",
+  "description": "A high-performance P2P and Bot-automated marketplace for CS2, Dota 2, and League of Legends assets.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
